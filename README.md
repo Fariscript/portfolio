@@ -6,7 +6,7 @@ Hi, I'm Faris, an electrical engineering student at Stanford. This is the source
 
 - **Projects**: things I've built, with links to code and demos
 - **Blog**: posts about my projects and what I'm learning in electrical engineering
-- **About**: a bit about me and how to get in touch
+- **Contact**: how to get in touch
 
 ## Built with
 

@@ -40,9 +40,13 @@ body {
   max-width: 800px;
   margin: 0 auto;
   padding: 1rem;
+  min-height: calc(100vh - 2rem); /* fill the window so Contact can sit at the bottom */
 }
 aside { position: sticky; top: 2em; align-self: start; text-align: right; }
 #main { min-width: 0; max-width: 36rem; padding-bottom: 4rem; }
+/* homepage: push Contact + footer to the bottom of the window */
+#main:not(.article) { display: flex; flex-direction: column; padding-bottom: 1rem; }
+#main:not(.article) > #contact { margin-top: auto; padding-top: 2em; }
 
 .avatar {
   width: 128px; height: 128px; margin: 8px 0 0 auto;
@@ -123,7 +127,7 @@ footer.foot { margin-top: 3em; color: var(--muted); font-size: .9em; }
 
 /* ---------- mobile ---------- */
 @media (max-width: 768px) {
-  #page { grid-template-columns: 1fr; gap: 0; }
+  #page { grid-template-columns: 1fr; grid-template-rows: auto 1fr; gap: 0; }
   aside { position: static; text-align: left; display: flex; align-items: center; gap: 16px; }
   .avatar { width: 56px; height: 56px; font-size: 2rem; margin: 8px 0 0; }
   aside nav ul { display: flex; gap: 16px; margin: 8px 0 0; }
@@ -136,3 +140,7 @@ footer.foot { margin-top: 3em; color: var(--muted); font-size: .9em; }
   #meteor-shower { display: none; }
   .rainbow:hover { animation: none; }
 }
+
+/* contact list */
+.contact { list-style: none; padding: 0; margin: 0; }
+.contact li { margin: .5em 0; }
