@@ -1,5 +1,6 @@
 # Editor / tool folders
-.claude/
+.claude/*
+!.claude/launch.json
 .vscode/
 .idea/
 
